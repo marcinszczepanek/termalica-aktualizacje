@@ -1,8 +1,8 @@
 {
-  "numer": 1124,
-  "wersja": "v11.24 (2026-11-21)",
-  "url": "https://raw.githubusercontent.com/marcinszczepanek/termalica-aktualizacje/main/firmware-1124.bin",
-  "rozmiar": 1506864,
-  "sha256": "53470fd34afc82edb74c84bedfb364e479a56a223a204495b06451aee60e08e9",
-  "podpis": "MEYCIQCM/JqWQYFnVWVhRd6yw0rrCnkA7tGAt4j/bQ101uLUFQIhAL3YLc/Pk7VGiTnuxlz8a8SpqKa6OOMF+MrVgF58g8ZK"
+  "numer": 1125,
+  "wersja": "v11.25 (2026-11-21)",
+  "url": "https://raw.githubusercontent.com/marcinszczepanek/termalica-aktualizacje/main/firmware-1125.bin",
+  "rozmiar": 1506944,
+  "sha256": "d99642da45b5237b5cf7eb610f4a318aacbff2d8a402d755883ba50596fe8633",
+  "podpis": "MEQCIBdOoNHwURlDO4uxkzG0tYpVxG0H/oTg1i0bkaVN2FzBAiBFcl7tKTddm4n02gq4C71YGMnlNhujjyvTrckHfGlMdw=="
 }
